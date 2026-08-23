@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>زمان تحویل شاهین پلاس اتومات — ثبت‌نام ۱۴۰۳</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f3ede0; --ink:#20241f; --ink-soft:#565043;
+    --saipa:#a1281f; --saipa-soft:#f7e9e6; --gold:#b8862c; --amber:#c9781f;
+    --line: rgba(32,36,31,0.16);
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent;}
+  html,body{margin:0; padding:0;}
+  body{
+    background: radial-gradient(circle at 15% 0%, rgba(184,134,44,0.07), transparent 40%), var(--paper);
+    color:var(--ink); font-family:'Vazirmatn', sans-serif; min-height:100vh; padding-bottom:40px;
+  }
+  ::selection{ background: var(--gold); color:#fff; }
+  .wrap{ max-width:640px; margin:0 auto; padding:0 16px; }
+  header{ padding:22px 0 18px; border-bottom:3px double var(--ink); }
+  .eyebrow{ font-family:'JetBrains Mono', monospace; font-size:11px; color:var(--ink-soft); margin-bottom:8px; display:flex; justify-content:space-between; }
+  #liveDate{ direction:ltr; unicode-bidi:plaintext; }
+  h1{ margin:0; font-size:21px; font-weight:800; line-height:1.55; }
+  .subtitle{ margin-top:6px; font-size:13px; color:var(--ink-soft); }
+  .status{ margin-top:16px; background:var(--ink); color:var(--paper); border-radius:4px; padding:14px 16px; font-size:13px; line-height:2; }
+  .status b{ color:var(--gold); }
+  .section-title{ margin:26px 0 12px; font-family:'JetBrains Mono', monospace; font-size:11px; letter-spacing:.04em; color:var(--ink-soft); display:flex; align-items:center; gap:8px; }
+  .section-title::after{ content:""; flex:1; height:1px; background:var(--line); }
+  .timeline{ position:relative; padding-inline-start:22px; }
+  .timeline::before{ content:""; position:absolute; inset-inline-start:6px; top:6px; bottom:6px; width:2px; background:var(--line); }
+  .t-item{ position:relative; padding-bottom:20px; }
+  .t-item:last-child{ padding-bottom:0; }
+  .t-dot{ position:absolute; inset-inline-start:-22px; top:3px; width:13px; height:13px; border-radius:50%; background:var(--paper); border:2.5px solid var(--saipa); }
+  .t-item.broken .t-dot{ border-color:var(--amber); }
+  .t-date{ font-family:'JetBrains Mono', monospace; font-size:11px; color:var(--saipa); font-weight:700; }
+  .t-item.broken .t-date{ color:var(--amber); }
+  .t-text{ font-size:13.5px; line-height:1.9; margin-top:3px; }
+  .t-tag{ display:inline-block; font-size:10.5px; font-weight:700; padding:1px 7px; border-radius:3px; margin-inline-start:6px; background:var(--saipa-soft); color:var(--saipa); }
+  .t-item.broken .t-tag{ background:#fbe9d3; color:var(--amber); }
+  .feed-head{ display:flex; align-items:center; justify-content:space-between; margin-top:26px; }
+  #feed{ display:flex; flex-direction:column; gap:12px; margin-top:12px; }
+  .card{ background:#fbf8f1; border:1px solid var(--line); border-radius:2px; padding:14px 15px 12px; position:relative; }
+  .card::before{ content:""; position:absolute; inset:5px; border:1px solid rgba(32,36,31,0.08); pointer-events:none; }
+  .card h2{ margin:0; font-size:14.5px; font-weight:700; line-height:1.6; }
+  .card .row{ display:flex; justify-content:space-between; align-items:center; margin-top:9px; font-family:'JetBrains Mono', monospace; font-size:10.5px; color:var(--ink-soft); }
+  .card a{ color:var(--ink); text-decoration:none; font-family:'Vazirmatn'; font-weight:600; font-size:12px; border-bottom:1.5px solid var(--gold); }
+  .state-msg{ text-align:center; padding:24px 10px; color:var(--ink-soft); font-size:13px; line-height:1.9; }
+  .note{ margin-top:24px; padding-top:14px; border-top:1px dashed var(--line); font-size:11.5px; color:var(--ink-soft); line-height:1.9; }
+  footer{ text-align:center; font-size:11px; color:var(--ink-soft); padding:20px 0 0; font-family:'JetBrains Mono', monospace; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="eyebrow">
+      <span>پیگیری تحویل خودرو</span>
+      <span id="liveDate"></span>
+    </div>
+    <h1>زمان تحویل شاهین پلاس اتومات — ثبت‌نام ۱۴۰۳</h1>
+    <div class="subtitle">خط زمانی وعده‌های تحویل + اخبار روزانه (به‌روزرسانی خودکار توسط ربات)</div>
+  </header>
+
+  <div class="status">
+    <b>آخرین وضعیت شناخته‌شده:</b> موعد تحویل این خودرو از «بهمن-اسفند ۱۴۰۳» چند بار به تعویق افتاده و آخرین بازهٔ رسمی اعلام‌شده (آذر تا دی ۱۴۰۴) نیز برای بسیاری از ثبت‌نامی‌ها سپری شده، بدون آنکه دعوتنامهٔ تحویل صادر شود.
+  </div>
+
+  <div class="section-title">خط زمانی وعده‌های تحویل</div>
+  <div class="timeline">
+    <div class="t-item">
+      <div class="t-dot"></div>
+      <div class="t-date">مرداد ۱۴۰۳</div>
+      <div class="t-text">فروش شاهین پلاس اتوماتیک برای منتخبین سامانهٔ یکپارچه (ثبت‌نام‌کنندگان شاهین CVT در ۱۴۰۲) آغاز شد؛ موعد تحویل اعلامی: <b>بهمن و اسفند ۱۴۰۳</b>.</div>
+    </div>
+    <div class="t-item broken">
+      <div class="t-dot"></div>
+      <div class="t-date">دی ۱۴۰۳ <span class="t-tag">تعویق</span></div>
+      <div class="t-text">در فراخوان جدید فروش، موعد تحویل شاهین پلاس اتوماتیک به <b>تیر الی دی‌ماه ۱۴۰۴</b> اصلاح شد.</div>
+    </div>
+    <div class="t-item broken">
+      <div class="t-dot"></div>
+      <div class="t-date">مرداد ۱۴۰۴ <span class="t-tag">تعویق</span></div>
+      <div class="t-text">در فراخوان تکمیل وجه برای همان دسته از متقاضیان، بازهٔ تحویل به <b>مهر الی آذر ۱۴۰۴</b> تغییر یافت.</div>
+    </div>
+    <div class="t-item broken">
+      <div class="t-dot"></div>
+      <div class="t-date">تا امروز <span class="t-tag">همچنان معطل</span></div>
+      <div class="t-text">بر اساس گزارش‌ها و اظهارات متقاضیان، حتی موعدهای آذر و دی ۱۴۰۴ هم برای بخش زیادی از ثبت‌نامی‌های شاهین پلاس اتوماتیک محقق نشده است.</div>
+    </div>
+  </div>
+
+  <div class="feed-head">
+    <div class="section-title" style="margin:0; flex:1;">جدیدترین اخبار</div>
+  </div>
+  <div id="feed">
+    <div class="state-msg">در حال بارگذاری…</div>
+  </div>
+
+  <div class="note" id="noteLine">
+    این صفحه هر روز صبح توسط یک ربات GitHub Actions به‌طور خودکار به‌روزرسانی می‌شود.
+  </div>
+
+  <footer id="footNote"></footer>
+</div>
+
+<script>
+  try{
+    var d = new Date();
+    var fmt = new Intl.DateTimeFormat('fa-IR-u-ca-persian', {year:'numeric', month:'long', day:'numeric'});
+    document.getElementById('liveDate').textContent = fmt.format(d);
+  }catch(e){}
+
+  function esc(s){
+    var d = document.createElement('div');
+    d.textContent = s || '';
+    return d.innerHTML;
+  }
+
+  fetch('data/news.json?t=' + Date.now())
+    .then(function(r){ return r.json(); })
+    .then(function(data){
+      var items = data.items || [];
+      var feed = document.getElementById('feed');
+      if(!items.length){
+        feed.innerHTML = '<div class="state-msg">خبری برای نمایش موجود نیست.</div>';
+      }else{
+        feed.innerHTML = items.map(function(it){
+          return '' +
+            '<article class="card">' +
+              '<h2>' + esc(it.title) + '</h2>' +
+              '<div class="row">' +
+                '<span>' + esc(it.source) + '</span>' +
+                '<a href="' + it.link + '" target="_blank" rel="noopener">مشاهده ↗</a>' +
+              '</div>' +
+            '</article>';
+        }).join('');
+      }
+      document.getElementById('footNote').textContent = 'به‌روزرسانی: ' + (data.updated_at || '—');
+    })
+    .catch(function(){
+      document.getElementById('feed').innerHTML = '<div class="state-msg">دریافت data/news.json ناموفق بود. مطمئن شوید فایل کنار index.html روی گیت‌هاب قرار دارد.</div>';
+    });
+</script>
+</body>
+</html>
